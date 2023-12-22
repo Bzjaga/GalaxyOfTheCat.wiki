@@ -9,4 +9,4 @@
 
 [Игровые империи](https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Игровые-Империи)
 
-Неигровые империи
+[Игровые империи](https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Неигровые-Империи)
