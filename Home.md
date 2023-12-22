@@ -7,6 +7,6 @@
 
 [Генерация феода](https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Генерация-Феода) (для происхождения Имперский феод)
 
-Игровые империи
+[Игровые империи](https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Игровые-Империи)
 
 Неигровые империи
