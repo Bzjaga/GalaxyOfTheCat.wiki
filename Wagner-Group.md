@@ -36,8 +36,13 @@
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые" align='center'></td>
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые" align='center'></td>
 </td></table></tr><tr>
-<td nowrap><b>Цивики :</b></td>
-<td nowrap>12</td>
+<td nowrap><b>Этики:</b></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/thumb/5/55/Fanatic_Militarist.png/50px-Fanatic_Militarist.png' title="Фанатичный Милитаризм" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/6/6a/Egalitarian.png' title="Эгалитаризм" align='center'></td>
+</tr><tr>
+<td nowrap><b>Цивики:</b></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/0a/Civic_private_military_companies.png' title="Частные военные компании" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/00/Civic_naval_contractors.png' title="Судостроительные подрядчики" align='center'></td>
 </tr>
 </table>
 <table style="width: 100%; border: none;" cellspacing="0" cellpadding="0" border="0">
