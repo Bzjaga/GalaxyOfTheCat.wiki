@@ -19,22 +19,22 @@
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
 <td nowrap><b>Начало:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png' title="Имперский феод" align='middle'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png' title="Имперский феод" align='center'></td>
 <td nowrap colspan="32">Имперский феод</td>
 </td></table></tr><tr>
 <td nowrap><b>Столица:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/9/9a/Trait_pc_continental_preference.png' title="Континентальный мир" align='middle'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/9/9a/Trait_pc_continental_preference.png' title="Континентальный мир" align='center'></td>
 <td nowrap colspan="32">Молькин</td>
 </td></table></tr><tr>
 <td nowrap><b>Раса:</b></td>
 <td nowrap colspan="32">Вагнер</td>
 </tr><tr>
 <td nowrap><b>Признаки:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные" align='middle'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/d/d7/Resilient.png' title="Выносливые" align='middle'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/7/7c/Trait_noxious.png' title="Вредоносные" align='middle'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые" align='middle'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые" align='middle'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/d/d7/Resilient.png' title="Выносливые" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/7/7c/Trait_noxious.png' title="Вредоносные" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые" align='center'></td>
 </td></table></tr><tr>
 <td nowrap><b>Цивики :</b></td>
 <td nowrap>12</td>
