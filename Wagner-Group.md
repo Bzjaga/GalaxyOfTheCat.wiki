@@ -19,7 +19,7 @@
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
 <td nowrap><b>Начало:</b></td>
-<td nowrap colspan="32" align='center'><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png'></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png'></td>
 <td nowrap colspan="32">Феод</td>
 </tr><tr>
 <td nowrap><b>Столица:</b></td>
