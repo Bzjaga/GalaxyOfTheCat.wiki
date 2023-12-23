@@ -19,22 +19,22 @@
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
 <td nowrap><b>Начало:</b></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png'></td>
+<td nowrap colspan="32" align='center'><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png'></td>
 <td nowrap colspan="32">Феод</td>
 </tr><tr>
 <td nowrap><b>Столица:</b></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/9/9a/Trait_pc_continental_preference.png'></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/9/9a/Trait_pc_continental_preference.png'></td>
 <td nowrap colspan="32">Молькин</td>
 </tr><tr>
 <td nowrap><b>Раса:</b></td>
 <td nowrap colspan="32">Вагнер</td>
 </tr><tr>
 <td nowrap><b>Признаки:</b></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные"></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/d/d7/Resilient.png' title="Выносливые"></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/7/7c/Trait_noxious.png' title="Вредоносные"></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые"></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые" data-file-width='29'></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные"></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/d/d7/Resilient.png' title="Выносливые"></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/7/7c/Trait_noxious.png' title="Вредоносные"></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые"></td>
+<td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые"></td>
 </tr><tr>
 <td nowrap><b>Цивики :</b></td>
 <td nowrap>12</td>
