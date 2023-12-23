@@ -29,13 +29,13 @@
 <td nowrap><b>Раса:</b></td>
 <td nowrap colspan="32">Вагнер</td>
 </tr><tr>
-<td nowrap><b>Признаки:</b></td>
+<td nowrap><b>Признаки:</b></td> <td><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные"></td>
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/d/d7/Resilient.png' title="Выносливые"></td>
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/7/7c/Trait_noxious.png' title="Вредоносные"></td>
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/5/5e/Trait_quarrelsome.png' title="Сварливые"></td>
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые"></td>
-</tr><tr>
+</td></table></tr><tr>
 <td nowrap><b>Цивики :</b></td>
 <td nowrap>12</td>
 </tr>
