@@ -18,14 +18,14 @@
 <td nowrap><b>Должность:</b></td>
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
-<td nowrap><b>Начало:</b></td>
+<td nowrap><b>Начало:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png'></td>
-<td nowrap colspan="32">Феод</td>
-</tr><tr>
-<td nowrap><b>Столица:</b></td>
+<td nowrap colspan="32">Имперский феод</td>
+</td></table></tr><tr>
+<td nowrap><b>Столица:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap align='center'><img src='https://stellaris.paradoxwikis.com/images/9/9a/Trait_pc_continental_preference.png'></td>
 <td nowrap colspan="32">Молькин</td>
-</tr><tr>
+</td></table></tr><tr>
 <td nowrap><b>Раса:</b></td>
 <td nowrap colspan="32">Вагнер</td>
 </tr><tr>
