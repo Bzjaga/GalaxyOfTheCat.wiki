@@ -1,5 +1,4 @@
 <table width="100%" cellspacing="0" cellpadding="0" border="">
-
 <td rowspan="32" width="90%">
 <a href='https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Неигровые-Империи'>Неигровая империя</a>.
 <br><br>
