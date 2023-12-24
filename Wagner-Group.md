@@ -24,7 +24,7 @@
 <td nowrap><b>Должность:</b></td>
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
-<td nowrap><b>Начало:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
+<td nowrap><b>Правление:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/1/18/Auth_corporate.png' title="Корпорация" align='center'></td>
 <td nowrap colspan="32">Корпоратократия</td>
 </td></table></tr><tr>
