@@ -1,12 +1,20 @@
 <table width="100%" cellspacing="0" cellpadding="0" border="">
 
-<td rowspan="32" width="50%">
-Неигровая империя.<br><br>
-ЧВК Вагнер является первым вассалом Постсоветского сюзерена.<br>
+<td rowspan="32" width="90%">
+Неигровая империя.
+<br><br>
+ЧВК Вагнер является первым вассалом Постсоветского сюзерена.
+<br>
 Предполагается их возможный конфликт, которые не замечен на практике. Также империи даны бонусы для анклава наёмников, чтобы та наиболее активно создавала и развивала анклавы. Парадоксовский ИИ пока на это не идёт, так что:<br>
-1. Ждите следующего патча игры<br>
+1. Ждите следующего патча игры
+<br>
 2. Если поведение не изменилось - см. пункт 1.
+<br><br>
+Начинает с 25 поселениями, стандартно для вассала имперского феода.
 </td><tr>
+<td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
+<td nowrap><img src='https://github.com/Bzjaga/GalaxyOfTheCat/assets/104531931/6af8f765-d761-4a86-a876-3117cdfd4546' title="Флаг" align='center'></td>
+</td></table></tr><tr>
 <td nowrap><b>Название:</b></td>
 <td nowrap colspan="32">Wagner Group</td>
 </tr><tr>
@@ -17,6 +25,10 @@
 <td nowrap colspan="32">Дирижёр</td>
 </tr><tr>
 <td nowrap><b>Начало:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/1/18/Auth_corporate.png' title="Корпорация" align='center'></td>
+<td nowrap colspan="32">Корпоратократия</td>
+</td></table></tr><tr>
+<td nowrap><b>Начало:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/2/28/Origins_imperial_fiefdom.png' title="Имперский феод" align='center'></td>
 <td nowrap colspan="32">Имперский феод</td>
 </td></table></tr><tr>
@@ -25,7 +37,7 @@
 <td nowrap colspan="32">Молькин</td>
 </td></table></tr><tr>
 <td nowrap><b>Раса:</b></td>
-<td nowrap colspan="32">Вагнер</td>
+<td nowrap colspan="32">Вагнер (Токсоид)</td>
 </tr><tr>
 <td nowrap><b>Признаки:</b></td> <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/8/8f/Very_Strong.png' title="Очень сильные" align='center'></td>
@@ -42,16 +54,4 @@
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/0a/Civic_private_military_companies.png' title="Частные военные компании" align='center' height='58' width='58'></td>
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/00/Civic_naval_contractors.png' title="Судостроительные подрядчики" align='center' height='58' width='58'></td>
 </tr>
-</table>
-<table style="width: 100%; border: none;" cellspacing="0" cellpadding="0" border="0">
-  <tr>
-    <td rowspan="3">1</td>
-    <td>2</td>
-  </tr>
-  <tr>
-    <td>3</td>
-  </tr>
-  <tr>
-    <td>4</td>
-  </tr>
 </table>
