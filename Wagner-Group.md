@@ -1,7 +1,7 @@
 <table width="100%" cellspacing="0" cellpadding="0" border="">
 
 <td rowspan="32" width="90%">
-Неигровая империя.
+<a href='https://github.com/Bzjaga/GalaxyOfTheCat/wiki/Неигровые-Империи'>Неигровая империя</a>.
 <br><br>
 ЧВК Вагнер является первым вассалом Постсоветского сюзерена.
 <br>
