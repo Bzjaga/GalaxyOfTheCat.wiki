@@ -13,6 +13,8 @@
 У Вагнеров три бонуса на силу армии, что делает их одними из лучших солдат в Галактике.
 <br><br>
 Начинает с 25 поселениями, стандартно для вассала имперского феода.
+<br><br>
+Статья актуальна для версии мода 0.5
 </td><tr>
 <td nowrap colspan="32"><table width="100%" cellspacing="0" cellpadding="0" border="0">
 <td nowrap><img src='https://github.com/Bzjaga/GalaxyOfTheCat/assets/104531931/6af8f765-d761-4a86-a876-3117cdfd4546' title="Флаг" align='center'></td>
