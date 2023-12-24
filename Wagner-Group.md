@@ -1,7 +1,11 @@
-<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<table width="100%" cellspacing="0" cellpadding="0" border="">
 
 <td rowspan="32" width="50%">
-Частная военная компания (ЧВК) «Ва́гнер» (другие названия: «Группа Вагнера», «Группа „Вагнер“»)
+Неигровая империя.<br><br>
+ЧВК Вагнер является первым вассалом Постсоветского сюзерена.<br>
+Предполагается их возможный конфликт, которые не замечен на практике. Также империи даны бонусы для анклава наёмников, чтобы та наиболее активно создавала и развивала анклавы. Парадоксовский ИИ пока на это не идёт, так что:<br>
+1. Ждите следующего патча игры<br>
+2. Если поведение не изменилось - см. пункт 1.
 </td><tr>
 <td nowrap><b>Название:</b></td>
 <td nowrap colspan="32">Wagner Group</td>
@@ -31,12 +35,12 @@
 <td nowrap><img src='https://stellaris.paradoxwikis.com/images/3/39/Trait_unruly.png' title="Неуправляемые" align='center'></td>
 </td></table></tr><tr>
 <td nowrap><b>Этики:</b></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/thumb/5/55/Fanatic_Militarist.png/50px-Fanatic_Militarist.png' title="Фанатичный Милитаризм" align='center'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/6/6a/Egalitarian.png' title="Эгалитаризм" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/thumb/5/55/Fanatic_Militarist.png/50px-Fanatic_Militarist.png' title="Фанатичный Милитаризм" align='center' height='58' width='58'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/6/6a/Egalitarian.png' title="Эгалитаризм" align='center' height='58' width='58'></td>
 </tr><tr>
 <td nowrap><b>Цивики:</b></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/0a/Civic_private_military_companies.png' title="Частные военные компании" align='center'></td>
-<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/00/Civic_naval_contractors.png' title="Судостроительные подрядчики" align='center'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/0a/Civic_private_military_companies.png' title="Частные военные компании" align='center' height='58' width='58'></td>
+<td nowrap><img src='https://stellaris.paradoxwikis.com/images/0/00/Civic_naval_contractors.png' title="Судостроительные подрядчики" align='center' height='58' width='58'></td>
 </tr>
 </table>
 <table style="width: 100%; border: none;" cellspacing="0" cellpadding="0" border="0">
